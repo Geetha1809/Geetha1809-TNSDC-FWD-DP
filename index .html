@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Front-End Web Developer Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      color: #333;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    nav {
+      background: #444;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .skills, .projects, .contact {
+      margin-top: 40px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 8px;
+      box-shadow: 0px 3px 6px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    button {
+      background: #007bff;
+      border: none;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hello,I'm Geetha</h1>
+    <p>Welcome to Front-End Web Developer</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am Geetha, i will create by Front-End Web Developer have created a coding for portfolio. I am preparing for Naan mudhalvan class..</p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <div class="card">✔️ HTML</div>
+    <div class="card">✔️ CSS</div>
+    <div class="card">✔️ JavaScript</div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="card">
+      <h3>HTML STATISTICS</h3>
+      <p>Different tags to View charts and metrics.</p>
+    </div>
+    <div class="card">
+      <h3>CSS FILES</h3>
+      <p>Style your files.</p>
+    </div>
+    <div class="card">
+      <h3>JAVASCRIPT SECURITY</h3>
+      <p>Manage access and roles.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Name: V.Geetha</p>
+    <p>Email: geethakasthuri945@gmail.com</p>
+    <button onclick="showMessage()">Click Me</button>
+    <p id="message" style="font-weight:bold; color:green;"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Front-End Web Developer | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").innerText = "Thanks for visiting my portfolio!";
+    }
+  </script>
+</body>
+</html>
